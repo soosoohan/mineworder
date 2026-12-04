@@ -5,13 +5,12 @@ All games are registered copyrights. Unauthorized copying or redistribution is p
 تمام گیمز کاپی رائٹ محفوظ ہیں۔ غیر مجاز نقل ممنوع ہے۔
 
 ---
-## 👤🆚🤖  워퍼즈 마인워더 콩(Worpuzz Mineworder Kong)
+## 👤🆚🤖  워퍼즈 마인워더 콩(Worpuzz MineWorder)
 
 워퍼즈 마인워더는 격자를 탐험하여 숨겨진 단어를 찾는 게임입니다!  
 Worpuzz MineWorder is a game where you explore a grid to find hidden words!   
-
-(“Mineworder”라는 이름은 “mine”와 “worder”의 조합입니다.)  
-(The name “Mineworder” is a combination of “mine” and “worder”.)
+(“MineWorder”라는 이름은 “mine”와 “worder”의 조합입니다.)  
+(The name “MineWorder” is a combination of “mine” and “worder”.)
 
 ### 🔎 게임 방법 / How to Play
 
@@ -62,7 +61,7 @@ We plan to develop games with more diverse topics and in various languages such 
 
 ---
 
-## 워퍼즈 마인워더(Worpuzz Mineworder) : https://soosooland.com/mineworder/ 
+## 워퍼즈 마인워더(Worpuzz MineWorder) : https://soosooland.com/mineworder/ 
 
 ## 🌟 Soosooland - Puzzle Game Hub by Han Soosoo
 
